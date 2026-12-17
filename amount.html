@@ -1,0 +1,33 @@
+<html>
+<head>
+<title>Total Amount</title>
+</head>
+<link href="D:\Thayanthika_Nelliady_SareeShop\Assets\BootStrap\Bootstrap-docs\Css\bootstrap.min.css" rel="stylesheet">
+<body class="bg-danger bg-opacity-10">
+
+<div class="container bg-danger bg-opacity-50 p-3 rounded-5 mt-5">
+<h2 class="text-center mt-5">Order(Total Amount)</h2>
+  <form class="">
+<div class="mb-3">
+  <input type="number" class="form-control" id="qty" placeholder="Enter Your Quantity">
+  <button type="button" class="btn btn-primary w-100 mt-5" onclick="calc()">See Total Price</button>
+  
+  <p id="result"></p>
+</div>
+</form>
+</div>
+
+
+<script>
+function calc()
+{
+let q=Number(document.getElementById("qty").value);
+let t=q*5999;
+
+document.getElementById("result").innerHTML="Total= " + t;
+}
+</script>
+
+<script src="D:\Thayanthika_Nelliady_SareeShop\Assets\BootStrap\Bootstrap-docs\Js\bootstrap.bundle.min.js"></script>
+</body>
+</html>

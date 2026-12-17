@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>Contact Us</title>
+</head>
+<link href="BootStrap\Bootstrap-docs\Css\bootstrap.min.css" rel="stylesheet">
+<body class="bg-danger bg-opacity-10">
+<marquee class="bg-warning mt-3 p-3 fs-3 fw-bold">We'd love to hear from you, Reach out for order.,enqures, or custom saree requests.</marquee> 
+<div class="container bg-danger bg-opacity-25 mt-5 p-3 rounded-5">
+ <h2 class="text-center mt-5">ContactUs </h2>
+ 
+ <div class="row">
+    <div class="col-6">
+	<h2 class="text-center">Send Us a Message</h2>
+      <form>
+		<div class="mb-3 mt-3">
+		  <label for="nam" class="form-label">Name</label>
+		  <input type="text" class="form-control" id="nam" placeholder="Enter Your Name">
+		  <p id="results" class="p-2"></p>
+		</div>
+		<div class="mb-3">
+		  <label for="" class="form-label">PhoneNumber</label>
+		  <input type="number" class="form-control" id="" placeholder="Enter Your PhoneNumber">
+		</div>
+		<div class="mb-3">
+		  <label for="" class="form-label">Select Saree</label>
+		  <select class="form-control">
+		  <option selected disabled>Choose a Saree Type</option>
+		  <option>Kanchipuram Saree</option>
+		  <option>Cotton Saree </option>
+		  <option>Cotton Saree </option>
+		  <option>Cotton Saree </option>
+		  </select>
+		</div>
+		<div class="mb-3">
+		  <label for="" class="form-label">Message</label>
+		  <textarea class="form-control" id="" rows="3"></textarea>
+		</div>
+		<button type="submit" onclick="checkform()" class="btn btn-primary w-100">Reserve My Saree</button>
+	 </form>
+    </div>
+    <div class="col-6">
+	<h2 class="text-center mb-5">Shop Information</h2>
+	 <p> Address:-M.M.V Road Nelliady Jaffna </p><p>PhoneNumber:- 0779876543</p><p>Email:-	thaya72@gmail.com </p>
+	 <br>
+	 <h3>Opening Hours</h3>
+	 <ul>
+		<li>Weekdays:-9a.m to 8p.m	</li>
+		<li>Weekend:-10a.m to 10p.m	</li>
+		
+		</ul>
+      <a href="whatsapp.html" class="btn btn-success w-100">Order on Whatsapp</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- function -->
+<script>
+function checkform()
+{
+	let n=document.getElementById("nam").value;
+
+	if(n=="")
+		{
+		document.getElementById("results").innerHTML="Please Enter Your Name Here";
+		}
+		else
+		{
+		document.getElementById("results").innerHTML="Thanks" + n + "Supporting us";
+		}
+}
+
+</script>
+
+<script src="BootStrap\Bootstrap-docs\Js\bootstrap.bundle.min.js"></script>
+</body>
+</html>
